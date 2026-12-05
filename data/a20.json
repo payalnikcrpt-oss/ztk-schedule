@@ -1,7 +1,7 @@
 {
  "meta": {
   "group": "А20",
-  "generated_at": "2026-12-04T15:49:26+02:00",
+  "generated_at": "2026-12-05T13:17:54+02:00",
   "main_pdf_url": "https://ztk.org.ua/files/Розклад занять 2 курс 20265.pdf",
   "main_pdf_sha256": "64084498b30b18481a5783baa5bff98cd72eb3d322dde6600503d854cbc0607f",
   "main_checked_at": "2026-12-04T05:41:17+02:00",
@@ -34,9 +34,7 @@
     ]
    }
   },
-  "changes_dates": [
-   "2026-12-04"
-  ],
+  "changes_dates": [],
   "warnings": [],
   "errors": [
    "Розклад 2 курсу: https://ztk.org.ua/files/Розклад занять 2 курс 20265.pdf не є PDF"
@@ -220,24 +218,7 @@
    "5": null
   }
  },
- "changes": {
-  "2026-12-04": [
-   {
-    "pair": 4,
-    "subject": "Біологія і екологія",
-    "teacher": "Дитинчеко І. М.",
-    "room": "208",
-    "cancelled": false
-   },
-   {
-    "pair": 3,
-    "subject": "Історія України",
-    "teacher": "Міщенко В.А.",
-    "room": "208",
-    "cancelled": false
-   }
-  ]
- },
+ "changes": {},
  "groups": {
   "А20": {
    "schedule": {
@@ -418,24 +399,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 4,
-      "subject": "Біологія і екологія",
-      "teacher": "Дитинчеко І. М.",
-      "room": "208",
-      "cancelled": false
-     },
-     {
-      "pair": 3,
-      "subject": "Історія України",
-      "teacher": "Міщенко В.А.",
-      "room": "208",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "А20А": {
    "schedule": {
@@ -564,9 +528,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "Д28": {
    "schedule": {
@@ -738,9 +700,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "Д29": {
    "schedule": {
@@ -912,9 +872,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "ЕЛ21": {
    "schedule": {
@@ -1086,9 +1044,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "ЕЛ21А": {
    "schedule": {
@@ -1212,17 +1168,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 4,
-      "subject": "Вступ до спеціальності",
-      "teacher": "Шевчик О.А.",
-      "room": "311",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "К27": {
    "schedule": {
@@ -1399,9 +1345,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "М24": {
    "schedule": {
@@ -1578,9 +1522,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "М24А": {
    "schedule": {
@@ -1709,9 +1651,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "МТ22": {
    "schedule": {
@@ -1880,24 +1820,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 4,
-      "subject": "Біологія і екологія",
-      "teacher": "Дитинчеко І. М.",
-      "room": "208",
-      "cancelled": false
-     },
-     {
-      "pair": 3,
-      "subject": "Історія України",
-      "teacher": "Міщенко В.А.",
-      "room": "208",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "МТ22А": {
    "schedule": {
@@ -2021,9 +1944,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "МТ23А": {
    "schedule": {
@@ -2147,9 +2068,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "П23": {
    "schedule": {
@@ -2321,17 +2240,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 4,
-      "subject": "Фізика і астрономія",
-      "teacher": "Гордійчук О.М.",
-      "room": "319",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "П24": {
    "schedule": {
@@ -2503,17 +2412,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 2,
-      "subject": "Фізика і астрономія",
-      "teacher": "Кочин І. С.",
-      "room": "300",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "П24А": {
    "schedule": {
@@ -2637,17 +2536,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 2,
-      "subject": "Фізика і астрономія",
-      "teacher": "Кочин І. С.",
-      "room": "300",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "С25": {
    "schedule": {
@@ -2819,17 +2708,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 4,
-      "subject": "Комп’ютерне проєктування",
-      "teacher": "Лісіцька Н. В.",
-      "room": "416",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "Ф25": {
    "schedule": {
@@ -3006,9 +2885,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "Ф25А": {
    "schedule": {
@@ -3137,9 +3014,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": []
-   }
+   "changes": {}
   },
   "ФК26": {
    "schedule": {
@@ -3311,17 +3186,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 3,
-      "subject": "Педагогіка",
-      "teacher": "Зелінська О. А.",
-      "room": "400а",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   },
   "ФК26А": {
    "schedule": {
@@ -3445,17 +3310,7 @@
      "5": null
     }
    },
-   "changes": {
-    "2026-12-04": [
-     {
-      "pair": 3,
-      "subject": "Педагогіка",
-      "teacher": "Зелінська О. А.",
-      "room": "400а",
-      "cancelled": false
-     }
-    ]
-   }
+   "changes": {}
   }
  }
 }
